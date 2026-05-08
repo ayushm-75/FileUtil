@@ -1,0 +1,11 @@
+venv/
+temp/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.egg-info/
+
+ffmpeg_build.zip
+ffmpeg_extracted/
